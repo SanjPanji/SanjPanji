@@ -1,5 +1,5 @@
 # 💫 About Me:
-🧠Software Developer college student in INTC<br>⏳ Future CS student in Italy<br>🛠️ I create random projects come to mind<br>💫 I know everything will be good
+🧠Software Developer college student in INTC<br>⏳ Future CS and Math student in Europe<br>🛠️ I create random projects come to mind<br>💫 I know everything will be good
 
 
 ## 🌐 Socials:
